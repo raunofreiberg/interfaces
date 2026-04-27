@@ -7,6 +7,7 @@ import { cache } from "react";
 import matter from "gray-matter";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 import { Icons, GitHub } from "./icons";
+import { CopyButton } from "./CopyButton";
 
 export default async function Index() {
   const markdown = await getMarkdown();
@@ -100,6 +101,9 @@ export default async function Index() {
       </div>
 
       <div className="content">
+        <div className="header">
+          <CopyButton content={markdown.content} />
+        </div>
         <h2>Introduction</h2>
         <MDXRemote
           source={markdown.content}
