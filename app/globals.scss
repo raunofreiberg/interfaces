@@ -388,6 +388,31 @@ main {
   }
 }
 
+.copyButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-family: var(--ff-sans);
+  color: var(--gray10);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  margin-left: auto;
+  border-radius: 3px;
+  transition: color 0.1s;
+
+  svg { width: 14px; height: 14px; }
+
+  &:hover { color: var(--gray12); }
+
+  &:focus-visible {
+    outline: 0;
+    box-shadow: var(--focus-shadow);
+  }
+}
+
 @media (max-width: 960px) {
   .horizontalFade {
     display: none;
